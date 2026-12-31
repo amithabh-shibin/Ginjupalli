@@ -1,0 +1,3 @@
+Open index.html to preview. Upload all files to hosting. Replace example.com in sitemap.xml with the final domain and add its absolute URL to robots.txt. The existing website uses a temporary UG monogram and external stock-photo URLs. Replace with approved branding or photos as needed. Example testimonials must be replaced with verified consented feedback before publishing. Confirm current practice details and applicable medical advertising requirements. WhatsApp form does not store data or confirm appointments.
+
+See GALLERY-NOTES.txt for the artwork and certificate update and publication checks.

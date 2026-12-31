@@ -1,0 +1,14 @@
+GALLERY UPDATE
+The existing five-page website is retained. Home has curated artwork and certificate previews; About the Doctor contains the full selected artwork gallery; Qualifications & Experience contains the five certificate scans. Footer links provide access from every page.
+15 artwork excerpts and 5 certificate images are supplied locally as compressed WebP files, with individual thumbnails and larger previews.
+Source scans were rotated or cropped to improve presentation and omit visible children's names, dates, and unrelated medical or personal details. Some drawings with personal information were omitted or cropped to part of the drawing. PDF 6 is an exact duplicate of PDF 5. The UAE attestation page containing reference details and the supporting fellowship letter were not included in the public gallery. The separate training certificate and fellowship certificate were included.
+Before publishing, have the doctor review the artwork and obtain any necessary consent or parental permission for public display. Confirm that certificates can be displayed publicly and are current where relevant. The images are artwork/certificates as supplied and not independently verified. Existing website photos are unchanged and still use remote image URLs. The original sample testimonial section remains clearly labelled.
+
+AWARDS UPDATE
+Five original award photographs added to the full Qualifications & Experience gallery, with three featured on Home. Full-size photos are unchanged; thumbnail crops remove excess background only. Captions are based on the visible plaque wording; the undated Burjeel plaque is not given an inferred date.
+
+CLINICAL SERVICES UPDATE
+The homepage and clinical-services page have been aligned with the requested service labels, replacing Paediatric Obesity with Adolescent Health. The appointment form reflects the same five categories. Asthma and adolescent-health use supplied photographs. Kidney health and infectious-disease imagery are illustrative rather than photographs of actual patients or practice. Confirm image publication rights and clinician approval before going live.
+
+DISPLAY NAME AND HOSPITAL UPDATE
+Dr. Uma Ginjupalli is the display name throughout the website. The full professional name is retained once in the About biography and original document images remain untouched. General Pediatric Nephrology is the clinical-service title and appointment option; actual fellowship and certificate wording is not altered. Adolescent Health remains the service title. Official Emirates International Hospital website https://www.eih.ae/home is highlighted and linked in all page headers/footers, the homepage feature, and contact page.

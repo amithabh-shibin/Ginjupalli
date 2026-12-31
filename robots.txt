@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Add absolute Sitemap URL after domain confirmation.
